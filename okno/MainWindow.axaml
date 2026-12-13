@@ -12,5 +12,6 @@
         <Separator Width="220" />
         <Button Content="Rozpocznij" HorizontalAlignment="Center" />
         <TextBox Watermark="Wpisz notatkę" Width="220" />
+        <CheckBox Content="Pokaż podpowiedzi" />
     </StackPanel>
 </Window>
