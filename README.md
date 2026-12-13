@@ -16,3 +16,4 @@ Historia zmian interfejsu. Liczba linii oznacza usunięte i dodane linie XAML; o
 12. Dodaj suwak postępu — diff: 1 linia; rozumiem: 1/1.
 13. Dodaj pasek postępu wypełniony w 60% — diff: 1 linia; rozumiem: 1/1.
 14. Dodaj etykietę „Postęp: 60%” — diff: 1 linia; rozumiem: 1/1.
+15. Wyróżnij nagłówek białą kartą z zaokrąglonymi rogami — diff: 8 linii; rozumiem: 8/8.
