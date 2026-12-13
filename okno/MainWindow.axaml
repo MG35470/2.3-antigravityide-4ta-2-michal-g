@@ -9,5 +9,6 @@
     <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
         <TextBlock Text="Warsztat" FontSize="32" FontWeight="Bold" Foreground="#2563EB" HorizontalAlignment="Center" />
         <TextBlock Text="Małe kroki, pewny diff" FontSize="16" HorizontalAlignment="Center" />
+        <Separator Width="220" />
     </StackPanel>
 </Window>
