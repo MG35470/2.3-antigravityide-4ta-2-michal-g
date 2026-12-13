@@ -14,3 +14,4 @@ Historia zmian interfejsu. Liczba linii oznacza usunięte i dodane linie XAML; o
 10. Dodaj pole tekstowe z podpowiedzią — diff: 1 linia; rozumiem: 1/1.
 11. Dodaj pole wyboru „Pokaż podpowiedzi” — diff: 1 linia; rozumiem: 1/1.
 12. Dodaj suwak postępu — diff: 1 linia; rozumiem: 1/1.
+13. Dodaj pasek postępu wypełniony w 60% — diff: 1 linia; rozumiem: 1/1.

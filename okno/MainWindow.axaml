@@ -14,5 +14,6 @@
         <TextBox Watermark="Wpisz notatkę" Width="220" />
         <CheckBox Content="Pokaż podpowiedzi" />
         <Slider Minimum="0" Maximum="100" Value="60" Width="220" />
+        <ProgressBar Minimum="0" Maximum="100" Value="60" Width="220" />
     </StackPanel>
 </Window>
