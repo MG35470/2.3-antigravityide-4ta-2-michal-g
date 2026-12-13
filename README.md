@@ -11,3 +11,4 @@ Historia zmian interfejsu. Liczba linii oznacza usunięte i dodane linie XAML; o
 7. Nadaj głównemu napisowi niebieski kolor — diff: 2 linie; rozumiem: 2/2.
 8. Oddziel nagłówek separatorem — diff: 1 linia; rozumiem: 1/1.
 9. Dodaj przycisk „Rozpocznij” — diff: 1 linia; rozumiem: 1/1.
+10. Dodaj pole tekstowe z podpowiedzią — diff: 1 linia; rozumiem: 1/1.
