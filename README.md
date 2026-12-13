@@ -7,3 +7,4 @@ Historia zmian interfejsu. Liczba linii oznacza usunięte i dodane linie XAML; o
 3. Pogrub napis „Warsztat” — diff: 2 linie; rozumiem: 2/2.
 4. Zmień tytuł okna na „Warsztat” — diff: 2 linie; rozumiem: 2/2.
 5. Ustaw jasne tło okna — diff: 1 linia; rozumiem: 1/1.
+6. Dodaj podtytuł pod napisem „Warsztat” — diff: 5 linii; rozumiem: 5/5.

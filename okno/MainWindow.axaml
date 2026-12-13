@@ -6,5 +6,8 @@
         x:Class="okno.MainWindow"
         Background="#F4F4F5"
         Title="Warsztat">
-    <TextBlock Text="Warsztat" FontSize="32" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+        <TextBlock Text="Warsztat" FontSize="32" FontWeight="Bold" HorizontalAlignment="Center" />
+        <TextBlock Text="Małe kroki, pewny diff" FontSize="16" HorizontalAlignment="Center" />
+    </StackPanel>
 </Window>
