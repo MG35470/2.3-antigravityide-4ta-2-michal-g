@@ -3,3 +3,4 @@
 Historia zmian interfejsu. Liczba linii oznacza usunięte i dodane linie XAML; ocena rozumienia odnosi się do analizy agenta.
 
 1. Wyśrodkuj napis „Warsztat” — diff: 2 linie; rozumiem: 2/2.
+2. Zwiększ rozmiar napisu do 32 px — diff: 2 linie; rozumiem: 2/2.
